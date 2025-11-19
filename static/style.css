@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; margin: 20px; }
+.container { max-width: 720px; margin: 0 auto; }
+.chat-box { border: 1px solid #ddd; height: 300px; overflow: auto; padding: 10px; background: #fafafa; }
+.msg { margin: 6px 0; padding: 6px 8px; border-radius: 6px; }
+.msg.user { background: #e6f0ff; text-align: right; }
+.msg.assistant { background: #f1f1f1; text-align: left; }
+.msg.error { background: #ffe6e6; color: #900; }
+#msg { width: 70%; padding: 8px; margin-top: 8px; }
+button { padding: 8px 12px; margin-left: 6px; }
+pre { background: #222; color: #eee; padding: 12px; max-height: 200px; overflow: auto; }

@@ -1,0 +1,5 @@
+flask
+python-dotenv
+azure-identify
+azure-ai-agents
+azure-ai-projects

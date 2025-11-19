@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Whiteboard Memory Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+<div class="container">
+    <h1>Whiteboard Memory Assistant</h1>
+
+    <div id="chat-box" class="chat-box"></div>
+
+    <input id="msg" placeholder="Ask something..." autocomplete="off">
+    <button type="button" onclick="send()">Send</button>
+    <button type="button" onclick="clearMemory()">Clear Memory</button>
+
+    <h3>Whiteboard Memory</h3>
+    <pre id="memory-box"></pre>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
